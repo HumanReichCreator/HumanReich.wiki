@@ -17,7 +17,7 @@ SGS_try_new_ways_focus_desc:0 "桑尼那一套已经行不通了。我们需要�
 SGS_fairy_withou_battle_focus:0 "强调妖精的一面"
 SGS_fairy_withou_battle_focus_desc:0 "战场妖精和其他妖精并没有本质上的区别。我们有必要给她们找到除战争以外的生活方式。"
 SGS_strong_fariy_be_youkai_focus:0 "强大的妖精将成为妖怪"
-SGS_strong_fariy_be_youkai_focus_desc:0 "八云紫曾经暗示露娜有成为妖怪的可能性。那么，其他的妖精，尤其是天然具备妖怪某些特征的战场妖精，是否也有可能成为妖怪呢？"
+SGS_strong_fariy_be_youkai_focus_desc:0 "人类，昆虫，莲花...万物都有成为妖怪的潜质。那么妖精，尤其是天然具备妖怪某些特征的战场妖精，是否也有可能成为妖怪呢？"
 SGS_develop_mic_focus:0 "推进旧厂房再利用"
 SGS_develop_mic_focus_desc:0 "我们现在极度缺乏装备，必须重启废弃的军工厂来填补缺口——我可不希望看到拿木棍和石头上战场的妖精。"
 SGS_develop_tech_focus:0 "妖精也能做科研"
