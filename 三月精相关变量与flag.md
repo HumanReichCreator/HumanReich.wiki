@@ -11,8 +11,12 @@
 ## SGS_civil_war_start
 - 标记内战开始
 - event：sgs.6
+## sgs_peaceful_transit_flag
+- 标记和平过渡
+- event：sgs.9
 
 # scripted effect
 ## SGS_init_hawk_dove_value
 - 初始化鹰派和鸽派的数值
 - event：sgs.6
+- event：sgs.9
