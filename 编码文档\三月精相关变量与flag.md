@@ -6,6 +6,9 @@
 ## sgs_dove_infl
 - 鸽派影响力
 - 初始于 SE：SGS_init_hawk_dove_value
+## global.manpower_escape_from_SGS
+- 记录从SGS逃出的人员数量，会加给其他国家
+- 相关事件：sgs.3031
 
 # country Flag
 ## SGS_civil_war_start
@@ -23,5 +26,7 @@
 
 
 # 备忘
-## 先军体制国策里鹰鸽派的内容填充
+## 人员逃跑事件发生之后给其他国家搞一个人力补充的效果，特别是红魔馆
+- 相关事件：sgs.3031
+## 先军体制国策里鹰鸽派的内容填充 **done**
 - 相关事件：sgs.3030
