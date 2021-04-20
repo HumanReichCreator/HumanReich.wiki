@@ -8,7 +8,7 @@
 - 初始于 SE：SGS_init_hawk_dove_value
 ## global.manpower_escape_from_SGS
 - 记录从SGS逃出的人员数量，会加给其他国家
-- 相关事件：sgs.3031
+- 定义于：sgs.3031
 
 # country Flag
 ## SGS_civil_war_start
