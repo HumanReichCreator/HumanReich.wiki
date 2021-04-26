@@ -17,9 +17,10 @@
 ## sgs_peaceful_transit_flag
 - 标记和平过渡
 - event：sgs.9
-## 装备问题解决方案
+## 装备问题解决方案相关flag
 - SGS_force_demand_equip和SGS_black_market_equip和SGS_on_own_way_equip
 - event： sgs.3035
+
 
 # scripted effect
 ## SGS_init_hawk_dove_value
