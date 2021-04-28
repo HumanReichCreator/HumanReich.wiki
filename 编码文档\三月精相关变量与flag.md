@@ -1,15 +1,23 @@
 看到了重要的才记一下，以后写了就记
 # 变量
-## sgs_hawk_infl
+## 鹰鸽派系统
+### sgs_hawk_infl
 - 鹰派影响力
 - 初始于 SE：SGS_init_hawk_dove_value
-## sgs_dove_infl
+### sgs_dove_infl
 - 鸽派影响力
 - 初始于 SE：SGS_init_hawk_dove_value
 ## global.manpower_escape_from_SGS
 - 记录从SGS逃出的人员数量，会加给其他国家
 - 定义于：sgs.3031
-
+## 装备问题-黑市商人的相关变量
+### sgs_current_black_marketer
+-  黑市商人类别
+- 数值对应：0:无；1：河童；2：妖精；3：人类
+### sgs_black_marketer_origin_repo_xxx(装备名)
+- 黑市商人的武器基本保有总量
+### sgs_black_marketer_repo_xxx(装备名)
+- 黑市商人的武器保有总量
 # country Flag
 ## SGS_civil_war_start
 - 标记内战开始
