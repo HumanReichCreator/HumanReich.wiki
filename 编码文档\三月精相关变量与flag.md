@@ -11,7 +11,7 @@
 - 记录从SGS逃出的人员数量，会加给其他国家
 - 定义于：sgs.3031
 ## 装备问题-黑市商人的相关变量
-### sgs_current_black_marketer
+### sgs_current_black_marketer/sgs_find_black_marketer
 -  黑市商人类别
 - 数值对应：0:无；1：河童；2：妖精；3：人类
 ### sgs_black_marketer_origin_repo_xxx(装备名)
