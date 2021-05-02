@@ -28,6 +28,9 @@
 ## 装备问题解决方案相关flag
 - SGS_force_demand_equip和SGS_black_market_equip和SGS_on_own_way_equip
 - event： sgs.3035
+## SGS_find_marketer_successfully/SGS_find_marketer_failed_but_fariy
+- 成功找到黑市商人
+- event： sgs.3037
 
 
 # scripted effect
