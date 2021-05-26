@@ -52,9 +52,9 @@ SGS_BaF_play_with_fairy_focus_desc:0 "有神社就有宴会，有宴会就有和
 
 
 SGS_peaceful_transit_focus:0 "和平过渡"
-SGS_peaceful_transit_focus_desc:0 "激进派的分裂行径违背了广大妖精们的意愿和利益，他们的图谋必将失败。为了统一，前进！"
+SGS_peaceful_transit_focus_desc:0 "安抚战场妖精的一系列举措起到了一定的作用。在三月精与激进的战场妖精进行谈判并达成共识后，【国家名】和平过渡到了新的阶段。三月精为首的集团将成立“主席团”作为最高决策机构。而大量战场妖精则几乎接管了整个国家管理事务。"
 SGS_civil_war_end_focus:0 "内战结束"
-SGS_civil_war_end_focus_desc:0 "激进派的分裂行径违背了广大妖精们的意愿和利益，他们的图谋必将失败。为了统一，前进！"
+SGS_civil_war_end_focus_desc:0 "对战场妖精的安抚并没有奏效，激进的战场妖精们挑起了内战反对三月精的权威。好在这场内战以三月精的胜利宣告结束"
 SGS_solidify_army_first_focus:0 "巩固先军体制"
 SGS_solidify_army_first_focus_desc:0 "激进派的分裂行径违背了广大妖精们的意愿和利益，他们的图谋必将失败。为了统一，前进！"
 SGS_postwar_confer_focus:0 "战后政治大会"
