@@ -68,7 +68,7 @@ SGS_find_suuport_equip_focus_desc:0 "所谓支援装备是指那些战场上不�
 SGS_focus_artillery_focus:0 "关注火炮"
 SGS_focus_artillery_focus_desc:0 "曾经在幻想乡相当罕见的火炮在近几年来被愈来愈多的“先进国家”运用于战争。根据战场妖精与生俱来的经验，就算有无数手持枪械的妖精，提供的火力也不及火炮的九牛一毛，过去我们对外战争难以取胜的一大原因也在于缺少火炮。因此，在解决装备问题的探索上，也是时候开始关注火炮等重武器了。"
 SGS_stonger_brains_focus:0 "武装头脑"
-SGS_stonger_brains_focus_desc:0 ""
+SGS_stonger_brains_focus_desc:0 "追求战争昏了头的战场妖精只能在内战中饮恨失败，这充分说明现在早已不是单靠武勇就可以战无不胜的时代了。为了贯彻斗争主义，建设强大的军队，我们必须要用技术和知识把头脑也武装起来。"
 SGS_expand_military_school_focus:0 "扩大军校规模"
 SGS_expand_military_school_focus_desc:0 "激进派的分裂行径违背了广大妖精们的意愿和利益，他们的图谋必将失败。为了统一，前进！"
 SGS_organzie_civilian_focus:0 "组织平民武装"
