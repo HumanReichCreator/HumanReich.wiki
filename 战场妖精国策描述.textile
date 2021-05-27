@@ -64,7 +64,7 @@ SGS_sunny_win_focus_desc:0 "桑尼所提出的被称为“经典方案”。作�
 SGS_equip_issue_focus:0 "应对装备问题"
 SGS_equip_issue_focus_desc:0 "渴求战争的我们总是因为缺少武器装备而陷入欲战不得的困境。除了不得以耐下心来发展工业，我们更需要探索解决这个问题更直接的方法。比如去黑市购买、勒索其他国家或是摸索简易生产工艺。"
 SGS_find_suuport_equip_focus:0 "整理支援装备"
-SGS_find_suuport_equip_focus_desc:0 "激进派的分裂行径违背了广大妖精们的意愿和利益，他们的图谋必将失败。为了统一，前进！"
+SGS_find_suuport_equip_focus_desc:0 "所谓支援装备"
 SGS_focus_artillery_focus:0 "关注火炮"
 SGS_focus_artillery_focus_desc:0 "激进派的分裂行径违背了广大妖精们的意愿和利益，他们的图谋必将失败。为了统一，前进！"
 SGS_stonger_brains_focus:0 "武装头脑"
