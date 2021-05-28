@@ -70,7 +70,7 @@ SGS_focus_artillery_focus_desc:0 "曾经在幻想乡相当罕见的火炮在近�
 SGS_stonger_brains_focus:0 "武装头脑"
 SGS_stonger_brains_focus_desc:0 "追求战争昏了头的战场妖精只能在内战中饮恨失败，这充分说明现在早已不是单靠武勇就可以战无不胜的时代了。为了贯彻斗争主义，建设强大的军队，我们必须要用技术和知识把头脑也武装起来。"
 SGS_expand_military_school_focus:0 "扩大军校规模"
-SGS_expand_military_school_focus_desc:0 "激进派的分裂行径违背了广大妖精们的意愿和利益，他们的图谋必将失败。为了统一，前进！"
+SGS_expand_military_school_focus_desc:0 "由于战场妖精有着与生俱来的所谓“现代化”的作战技能和战术知识，曾经我们也考虑过让他们开办小讲堂传授这些知识。如今内战结束政局平稳，我们需要进一步扩大小讲堂的规模使其成为真正的“军校”，来推进我国的强军建设"
 SGS_organzie_civilian_focus:0 "组织平民武装"
 SGS_organzie_civilian_focus_desc:0 "激进派的分裂行径违背了广大妖精们的意愿和利益，他们的图谋必将失败。为了统一，前进！"
 SGS_mili_admin_focus:0 "鼓励军人从政"
