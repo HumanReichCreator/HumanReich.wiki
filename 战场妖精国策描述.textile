@@ -72,7 +72,7 @@ SGS_stonger_brains_focus_desc:0 "追求战争昏了头的战场妖精只能在�
 SGS_expand_military_school_focus:0 "扩大军校规模"
 SGS_expand_military_school_focus_desc:0 "由于战场妖精有着与生俱来的所谓“现代化”的作战技能和战术知识，曾经我们也考虑过让他们开办小讲堂传授这些知识。如今内战结束政局平稳，我们需要进一步扩大小讲堂的规模使其成为真正的“军校”，来推进我国的强军建设"
 SGS_organzie_civilian_focus:0 "组织平民武装"
-SGS_organzie_civilian_focus_desc:0 "激进派的分裂行径违背了广大妖精们的意愿和利益，他们的图谋必将失败。为了统一，前进！"
+SGS_organzie_civilian_focus_desc:0 "战场妖精的叛乱说明军事上并不能完全依靠他们，我们需要借鉴战场妖精的作战能力，组织并训练由普通妖精构成的强大的平民武装。一方面应对战场妖精可能的再次失控，另一方面也可以弥补战场妖精数量不足的缺点。"
 SGS_mili_admin_focus:0 "鼓励军人从政"
 SGS_mili_admin_focus_desc:0 "激进派的分裂行径违背了广大妖精们的意愿和利益，他们的图谋必将失败。为了统一，前进！"
 SGS_Baf_worker:0 "鼓励战场妖精进工厂"
